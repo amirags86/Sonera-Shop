@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { Menu, ShoppingBag, X } from 'lucide-react';
 import { toPersianDigits } from '../utils/format';
+import { SoneraLogotype } from './SoneraLogotype';
 
 interface HeaderProps {
   cartCount: number;
@@ -20,12 +21,13 @@ export function Header({ cartCount, onOpenCart }: HeaderProps) {
   return (
     <header className="sticky top-0 z-40 border-b border-[#E2E2DE] bg-[#F7F7F5]/95 backdrop-blur-sm">
       <div className="mx-auto flex h-14 max-w-[1160px] items-center justify-between gap-6 px-4 lg:px-6">
-        {/* Zone 1: Single brand wordmark */}
+        {/* Zone 1: Modern English brand logotype */}
         <a
           href="#top"
-          className="text-lg font-bold tracking-tight text-[#141413] whitespace-nowrap shrink-0"
+          aria-label="SONERA — صفحه اصلی سونرا"
+          className="inline-flex items-center whitespace-nowrap shrink-0 py-1 transition-opacity hover:opacity-80"
         >
-          سونرا
+          <SoneraLogotype className="h-[18px] w-auto" />
         </a>
 
         {/* Zone 2: Clean single-line navigation links */}

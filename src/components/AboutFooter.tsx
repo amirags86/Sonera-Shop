@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { Ruler, X } from 'lucide-react';
+import { SoneraLogotype } from './SoneraLogotype';
 
 const SIZE_CHART = [
   { size: 'S', chest: '۹۲–۹۶', waist: '۷۶–۸۰', shoulder: '۴۳', length: '۷۰' },
@@ -59,7 +60,9 @@ export function AboutFooter() {
         <div className="mx-auto max-w-[1160px] px-4 lg:px-6">
           <div className="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-4">
             <div className="space-y-3">
-              <p className="text-lg font-bold text-[#141413]">سونرا</p>
+              <div className="flex">
+                <SoneraLogotype className="h-[20px] w-auto" />
+              </div>
               <p className="text-xs leading-6 text-[#5C5C57]">
                 بوتیک معاصر پوشاک مردانه. ترکیب دوخت دقیق با ابزارهای هوشمند انتخاب و پرو آنلاین.
               </p>
