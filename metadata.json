@@ -1,0 +1,6 @@
+{
+  "name": "سونرا | بوتیک لباس مردانه",
+  "description": "بوتیک مدرن لباس مردانه سونرا با قابلیت ست کردن هوشمند لباس و پرو آنلاین با واقعیت افزوده",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
